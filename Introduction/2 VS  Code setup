@@ -1,0 +1,9 @@
+Download the Installer: Go to the official VS Code download page and select the Windows installer (User Setup is recommended for most).
+Run the Setup: Open the downloaded .exe file (e.g., VSCodeUserSetup-{version}.exe).
+Accept License: Review and accept the license agreement, then click Next.
+Choose Location: Accept the default installation path or browse for a new one, then click Next.
+Select Tasks: For the best experience, check the boxes for:
+Add to PATH: Allows you to launch VS Code from the command line using code ..
+Register as editor for supported file types.
+Add "Open with Code" to context menu: Lets you right-click folders/files to open them directly in VS Code.
+Install & Finish: Click Install. Once finished, check Launch Visual Studio Code and click Finish
