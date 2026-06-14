@@ -6,4 +6,5 @@ Select Tasks: For the best experience, check the boxes for:
 Add to PATH: Allows you to launch VS Code from the command line using code ..
 Register as editor for supported file types.
 Add "Open with Code" to context menu: Lets you right-click folders/files to open them directly in VS Code.
-Install & Finish: Click Install. Once finished, check Launch Visual Studio Code and click Finish
+Install & Finish: Click Install. 
+Once finished, check Launch Visual Studio Code and click Finish
